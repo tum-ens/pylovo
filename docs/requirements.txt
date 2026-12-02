@@ -5,12 +5,12 @@
 # sphinx-autoapi parses src/pylovo statically, so pylovo itself is not installed.
 sphinx==9.1.1
 furo==2025.12.19
-sphinx-autoapi==3.8.1
+sphinx-autoapi==3.9.0
 sphinx-copybutton==0.5.2
-sphinx-design==0.7.0
+sphinx-design==0.8.0
 # render the stored outputs of the tutorial notebooks (no execution)
 myst-nb==1.4.0
-myst-parser==5.1.0
+myst-parser==5.2.0
 # parse the docstrings (sphinx-autoapi: astroid, Sphinx: docutils)
 astroid==4.3.4
 docutils==0.22.4
